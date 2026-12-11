@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 582">
+              <rect width="780" height="582" fill="#ffd84d"/>
+              <text x="60" y="150" fill="#1c0707" font-family="Cal Sans, Inter, sans-serif" font-size="120">iTurn</text>
+              <text x="64" y="200" fill="#1c0707" font-family="Inter, sans-serif" font-size="20" opacity=".7">Driving lessons, picked up at your door.</text>
+              <g class="cover__phone">
+                <rect x="440" y="70" width="250" height="500" rx="38" fill="#1c0707"/>
+                <rect x="454" y="84" width="222" height="472" rx="28" fill="#fff7e0"/>
+                <path d="M480 470 C 520 400, 600 430, 600 360 S 520 260, 640 190" stroke="#cf0909" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round" fill="none"/>
+                <circle cx="480" cy="470" r="12" fill="#1c0707"/>
+                <circle cx="640" cy="190" r="16" fill="#cf0909"/><circle cx="640" cy="190" r="6" fill="#fff"/>
+                <rect x="470" y="104" width="190" height="44" rx="14" fill="#fff" stroke="#1c0707" stroke-opacity=".1"/>
+                <rect x="486" y="120" width="110" height="12" rx="6" fill="#1c0707" opacity=".6"/>
+              </g>
+              <g fill="#1c0707"><rect x="60" y="300" width="232" height="56" rx="28"/><text x="176" y="335" text-anchor="middle" fill="#ffd84d" font-family="Inter, sans-serif" font-weight="600" font-size="18" letter-spacing="1">BOOK A LESSON</text></g>
+            </svg>

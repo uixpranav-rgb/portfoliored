@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pranav — Senior Product Designer</title>
+  <meta name="description" content="Pranav — Senior Product Designer.">
+  <meta name="theme-color" content="#cf0909">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500;600&family=Mansalva&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body data-page="home" data-chapter="hero">
+
+  <div class="curtain" aria-hidden="true"><span class="curtain__logo">Pranav</span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <header class="nav"></header>
+  <div class="mobile-menu" aria-hidden="true"></div>
+
+  <!-- character stage: pinned, changes pose per chapter -->
+  <div class="stage" aria-hidden="true">
+    <div class="char" data-pose="thumbsup">
+      <div class="char__move">
+        <div class="char__body">
+          <img class="pose" data-pose="thumbsup" src="assets/pose-thumbsup.png" alt="">
+          <img class="pose" data-pose="dreamy" src="assets/pose-dreamy.png" alt="" decoding="async">
+          <img class="pose" data-pose="thinking" src="assets/pose-thinking.png" alt="" decoding="async">
+          <img class="pose" data-pose="chin" src="assets/pose-chin.png" alt="" decoding="async">
+        </div>
+      </div>
+      <div class="char__bubble"><span></span></div>
+    </div>
+  </div>
+
+  <main id="top"></main>
+  <footer></footer>
+
+  <script src="render.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

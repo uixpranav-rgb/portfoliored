@@ -1,0 +1,496 @@
+{
+  "site": {
+    "name": "Pranav",
+    "role": "Senior Product Designer",
+    "title": "Pranav — Senior Product Designer",
+    "description": "Pranav is a Senior Product Designer making digital products look better, work smarter and feel easier.",
+    "email": "hello@yourdomain.com",
+    "resumeUrl": "resume.pdf",
+    "marquee": "Let’s make things that make sense",
+    "footerNote": "© 2026 Pranav · Senior Product Designer"
+  },
+  "hero": {
+    "eyebrow": "Yes, a real human designed this.",
+    "headline": "I design\nthings\nthat\nmake\nsense.",
+    "intro": "Making digital products look better, work smarter, and feel easier. From big ideas to tiny interactions, I design experiences people enjoy using.",
+    "hint": "psst… click me",
+    "scrollCue": "Scroll to meet me",
+    "reactions": [
+      "Yes, the hair is real.",
+      "Psst… the case studies are just below.",
+      "Pixel-perfect. Hair, not so much.",
+      "I wink at good UX.",
+      "Ask me about the FIFA project!",
+      "Still here. Still designing."
+    ]
+  },
+  "journey": {
+    "eyebrow": "The journey so far",
+    "items": [
+      {
+        "date": "2026 — Present",
+        "role": "Senior Product Designer · Way.com",
+        "desc": "Designing digital experiences across parking, automotive services, SaaS platforms, and mobile products. Turning complex workflows into intuitive experiences that work for people and businesses.",
+        "meta": "Best Designer Award · FIFA World Cup 2026",
+        "trophy": true
+      },
+      {
+        "date": "May 2025 — Present",
+        "role": "Freelance UI/UX Designer · Independent",
+        "desc": "Creating responsive websites and digital products for SaaS, e-commerce and lifestyle clients.",
+        "meta": "",
+        "trophy": false
+      },
+      {
+        "date": "Sep 2022 — May 2025",
+        "role": "UI/UX Designer · PromptTech Global",
+        "desc": "Led enterprise and SaaS redesigns, user research and usability improvements.",
+        "meta": "25% improvement in usability scores",
+        "trophy": false
+      },
+      {
+        "date": "Apr 2021 — Sep 2022",
+        "role": "UI/UX Designer · UC Monks",
+        "desc": "Designed iTurn, a driving-lesson app offering doorstep pickup, with user experiences for student enrolment, lesson scheduling, and driving licence support. Also built reusable design-system components and mobile-first interfaces.",
+        "meta": "",
+        "trophy": false
+      },
+      {
+        "date": "Education",
+        "role": "Diploma in Computer Science ·",
+        "desc": "Sree Rama Government Polytechnic College · 2017",
+        "meta": "",
+        "trophy": false
+      }
+    ]
+  },
+  "work": {
+    "title": "Selected Works",
+    "allLabel": "See all projects"
+  },
+  "projects": [
+    {
+      "id": "fifa-world-cup-2026",
+      "status": "published",
+      "featured": true,
+      "title": "FIFA World Cup 2026",
+      "subtitle": "Match-Day Parking Experience",
+      "year": "2026",
+      "tags": [
+        "Product Design",
+        "2026"
+      ],
+      "filters": [
+        "product"
+      ],
+      "cover": "assets/fifa-hero.jpg",
+      "badge": "Best Designer Award",
+      "line": "Match-day parking discovery for fans travelling to the World Cup, designed at Way.com.",
+      "heroImage": "assets/fifa-hero.jpg",
+      "facts": [
+        {
+          "label": "Project",
+          "value": "Parking",
+          "highlight": false
+        },
+        {
+          "label": "Company",
+          "value": "Way.com",
+          "highlight": false
+        },
+        {
+          "label": "Scope of Work:",
+          "value": "Product Design",
+          "highlight": false
+        },
+        {
+          "label": "Year:",
+          "value": "2026",
+          "highlight": false
+        },
+        {
+          "label": "Recognition:",
+          "value": "Best Designer Award",
+          "highlight": true
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Project Overview",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Big match. Bigger crowds. One less thing to worry about: parking.\n\nFor fans travelling to FIFA World Cup 2026 matches, finding a reliable place to park is part of the match-day experience. The challenge was to make parking discovery feel clear, fast and dependable before the excitement of kick-off.\n\nI designed a match-focused parking experience that connects the event people are attending with nearby parking options, helping fans move from planning to a confident booking."
+            },
+            {
+              "type": "gallery",
+              "images": [
+                "assets/fifa-1.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The Strategy",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Start with the match, not the parking lot.\n\nThe experience puts the event at the centre of the journey. Fans can orient themselves around the match and venue, then explore parking choices relevant to where they need to be.\n\nThe experience was shaped around three principles:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Make match and venue discovery the starting point",
+                "Make nearby parking options easy to scan and compare",
+                "Keep the path from discovery to booking focused"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The goal was to reduce decision friction without adding complexity to an already busy match-day journey."
+            },
+            {
+              "type": "gallery",
+              "images": [
+                "assets/fifa-2.jpg",
+                "assets/fifa-3.jpg",
+                "assets/fifa-4.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The Visual Language",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The visual direction needed to carry the energy of a global sporting event while keeping practical information easy to understand.\n\nThe design balances excitement with utility:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Strong event-led hierarchy that makes the match the hero",
+                "Clear venue and parking information with readable contrast",
+                "A focused layout that keeps key decisions in view"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The visual system supports quick scanning. Event energy draws fans in; structured information helps them make a decision with confidence."
+            }
+          ]
+        },
+        {
+          "heading": "The Experience",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "From match intent to a parking plan."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Discover the match",
+                "Identify the venue",
+                "Explore nearby parking",
+                "Continue to booking"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The journey is organised around a simple sequence: discover the match, identify the venue, explore nearby parking and continue to booking. Each step is designed to keep the next decision obvious.\n\nLess searching. More time for the match.\n\nBy connecting event discovery with parking discovery, the experience makes an essential part of match-day planning feel more straightforward."
+            },
+            {
+              "type": "gallery",
+              "images": [
+                "assets/fifa-5.jpg",
+                "assets/fifa-6.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The Outcome",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The work brought event-led parking discovery into focus.\n\nThe project was recognised with a Best Designer Award at Way.com."
+            },
+            {
+              "type": "quote",
+              "text": "A useful reminder: great event experiences are built from the details fans should not have to worry about."
+            },
+            {
+              "type": "text",
+              "text": "My focus was to make the practical part of match day feel effortless.\n\nA better parking journey gives fans one more reason to look forward to kick-off."
+            },
+            {
+              "type": "gallery",
+              "images": [
+                "assets/fifa-2.jpg",
+                "assets/fifa-3.jpg",
+                "assets/fifa-4.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moonbake",
+      "status": "soon",
+      "featured": true,
+      "title": "Moonbake",
+      "subtitle": "Packaging & identity",
+      "year": "2026",
+      "tags": [
+        "Packaging",
+        "2026"
+      ],
+      "filters": [
+        "brand"
+      ],
+      "cover": "assets/moonbake.jpg",
+      "badge": "",
+      "line": "A sleepy little logo for a bakery that opens at 4am.",
+      "heroImage": "assets/moonbake.jpg",
+      "facts": [
+        {
+          "label": "Project",
+          "value": "Packaging",
+          "highlight": false
+        },
+        {
+          "label": "Year:",
+          "value": "2026",
+          "highlight": false
+        }
+      ],
+      "sections": []
+    },
+    {
+      "id": "enterprise-saas",
+      "status": "soon",
+      "featured": true,
+      "title": "Enterprise SaaS",
+      "subtitle": "Redesign at PromptTech Global",
+      "year": "2022–25",
+      "tags": [
+        "UX Research",
+        "2022–25"
+      ],
+      "filters": [
+        "product"
+      ],
+      "cover": "assets/cover-saas.svg",
+      "badge": "",
+      "line": "Enterprise redesigns at PromptTech Global that lifted usability scores by 25%.",
+      "heroImage": "assets/cover-saas.svg",
+      "facts": [
+        {
+          "label": "Company",
+          "value": "PromptTech Global",
+          "highlight": false
+        },
+        {
+          "label": "Result",
+          "value": "+25% usability",
+          "highlight": true
+        }
+      ],
+      "sections": []
+    },
+    {
+      "id": "iturn",
+      "status": "soon",
+      "featured": true,
+      "title": "iTurn",
+      "subtitle": "Driving-lesson app",
+      "year": "2021–22",
+      "tags": [
+        "Mobile App",
+        "2021–22"
+      ],
+      "filters": [
+        "mobile",
+        "product"
+      ],
+      "cover": "assets/cover-iturn.svg",
+      "badge": "",
+      "line": "A driving-lesson app with doorstep pickup, lesson scheduling and licence support.",
+      "heroImage": "assets/cover-iturn.svg",
+      "facts": [
+        {
+          "label": "Company",
+          "value": "UC Monks",
+          "highlight": false
+        },
+        {
+          "label": "Platform",
+          "value": "Mobile",
+          "highlight": false
+        }
+      ],
+      "sections": []
+    }
+  ],
+  "projectsPage": {
+    "title": "Selected work",
+    "intro": "Product design across parking, SaaS, mobile and brand — from big ideas to tiny interactions."
+  },
+  "services": {
+    "title": "Services",
+    "items": [
+      {
+        "name": "Product & UX Strategy",
+        "tags": [
+          "Flows",
+          "Journeys"
+        ],
+        "line": "Turning fuzzy problems into clear journeys, flows and priorities the whole team can rally behind.",
+        "image": "assets/service-flow.svg"
+      },
+      {
+        "name": "UI & Visual Design",
+        "tags": [
+          "Interfaces",
+          "Type"
+        ],
+        "line": "Interfaces that look sharp and read even sharper — hierarchy first, decoration second.",
+        "image": "assets/service-ui.svg"
+      },
+      {
+        "name": "Design Systems",
+        "tags": [
+          "Components",
+          "Tokens"
+        ],
+        "line": "Reusable components and tokens, so teams ship faster and products stay consistent.",
+        "image": "assets/service-system.svg"
+      },
+      {
+        "name": "Mobile & Web Apps",
+        "tags": [
+          "Responsive",
+          "Mobile-first"
+        ],
+        "line": "Responsive websites and mobile-first products for SaaS, e-commerce and lifestyle brands.",
+        "image": "assets/service-mobile.svg"
+      },
+      {
+        "name": "Research & Usability",
+        "tags": [
+          "Interviews",
+          "Testing"
+        ],
+        "line": "Talking to users, testing early and measuring what actually got better.",
+        "image": "assets/service-research.svg"
+      },
+      {
+        "name": "Prototyping & Motion",
+        "tags": [
+          "Interaction",
+          "Micro"
+        ],
+        "line": "Clickable prototypes and micro-interactions that sell the idea before a single line of code.",
+        "image": "assets/service-proto.svg"
+      }
+    ]
+  },
+  "numbers": {
+    "eyebrow": "In numbers",
+    "items": [
+      {
+        "value": "5",
+        "suffix": "+",
+        "label": "Years shaping digital products and experiences."
+      },
+      {
+        "value": "∞",
+        "suffix": "",
+        "label": "Ideas explored, iterations made, pixels pushed."
+      },
+      {
+        "value": "1",
+        "suffix": "",
+        "label": "Best Designer Award at Way.com. Apparently, pixels do pay off."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let’s talk.",
+    "lede": "Tell me a little about your product and the problem you’re trying to solve. I reply to every message within two working days.",
+    "availability": "Open to product design roles & collaborations",
+    "formTitle": "Start a project",
+    "peekHello": "Ooh, a new project?",
+    "peekThanks": "Talk soon!"
+  },
+  "playground": {
+    "title": "Playground",
+    "intro": "Explorations, side quests and visual experiments — the stuff that doesn’t fit in a case study.",
+    "pageSize": 8,
+    "items": [
+      {
+        "image": "assets/fifa-2.jpg",
+        "title": "Moodboard 01",
+        "caption": "Colour and light study",
+        "tag": "Visual"
+      },
+      {
+        "image": "assets/cover-iturn.svg",
+        "title": "iTurn concept",
+        "caption": "Booking flow cover",
+        "tag": "Mobile"
+      },
+      {
+        "image": "assets/fifa-4.jpg",
+        "title": "Moodboard 02",
+        "caption": "Scale and contrast",
+        "tag": "Visual"
+      },
+      {
+        "image": "assets/moonbake.jpg",
+        "title": "Moonbake",
+        "caption": "Packaging mock-up",
+        "tag": "Brand"
+      },
+      {
+        "image": "assets/fifa-6.jpg",
+        "title": "Moodboard 03",
+        "caption": "Vertical rhythm",
+        "tag": "Visual"
+      },
+      {
+        "image": "assets/cover-saas.svg",
+        "title": "Dashboard concept",
+        "caption": "Enterprise SaaS exploration",
+        "tag": "UI"
+      },
+      {
+        "image": "assets/fifa-5.jpg",
+        "title": "Moodboard 04",
+        "caption": "Motion and fabric",
+        "tag": "Visual"
+      },
+      {
+        "image": "assets/fifa-3.jpg",
+        "title": "Moodboard 05",
+        "caption": "Texture study",
+        "tag": "Visual"
+      },
+      {
+        "image": "assets/service-ui.svg",
+        "title": "Type specimen",
+        "caption": "Cal Sans + Inter",
+        "tag": "UI"
+      },
+      {
+        "image": "assets/fifa-1.jpg",
+        "title": "Moodboard 06",
+        "caption": "Portrait lighting",
+        "tag": "Visual"
+      }
+    ]
+  }
+}

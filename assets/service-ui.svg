@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 582">
+              <rect width="780" height="582" fill="#1c0707"/>
+              <text class="aa" x="70" y="330" fill="#fff" font-family="Cal Sans, Inter, sans-serif" font-size="260">Aa</text>
+              <g class="swatches"><circle cx="520" cy="190" r="46" fill="#cf0909"/><circle cx="620" cy="190" r="46" fill="#fff3ea"/><circle cx="520" cy="300" r="46" fill="#a2080b"/><circle cx="620" cy="300" r="46" fill="#fff" stroke="#fff"/></g>
+              <rect x="70" y="420" width="250" height="64" rx="32" fill="#fff"/><text x="195" y="460" text-anchor="middle" fill="#1c0707" font-family="Inter, sans-serif" font-weight="600" font-size="18" letter-spacing="1">GET STARTED</text>
+              <rect x="340" y="420" width="64" height="64" rx="32" fill="none" stroke="#fff" stroke-width="2"/><path d="M360 464 L384 440 M366 440 H384 V458" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            </svg>

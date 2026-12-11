@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 582">
+              <rect width="780" height="582" fill="#fff3ea"/>
+              <line x1="80" y1="480" x2="700" y2="480" stroke="#1c0707" stroke-opacity=".2" stroke-width="2"/>
+              <g class="bars" fill="#1c0707">
+                <rect x="100" y="380" width="70" height="100" rx="10" opacity=".15"/>
+                <rect x="200" y="340" width="70" height="140" rx="10" opacity=".2"/>
+                <rect x="300" y="300" width="70" height="180" rx="10" opacity=".3"/>
+                <rect x="400" y="250" width="70" height="230" rx="10" opacity=".45"/>
+                <rect x="500" y="170" width="70" height="310" rx="10" fill="#cf0909"/>
+              </g>
+              <text x="440" y="130" fill="#1c0707" font-family="Cal Sans, Inter, sans-serif" font-size="96">+25%</text>
+              <text x="444" y="160" fill="#1c0707" opacity=".6" font-family="Inter, sans-serif" font-weight="600" font-size="15" letter-spacing="2">USABILITY SCORE</text>
+            </svg>

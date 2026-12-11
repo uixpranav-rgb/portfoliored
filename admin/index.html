@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Portfolio CMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Mansalva&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top__brand"><span class="top__logo">Pranav</span><span class="top__tag">CMS</span></div>
+    <div class="top__status" data-status>Loading…</div>
+    <div class="top__actions">
+      <a class="btn btn--ghost" href="/" target="_blank" rel="noopener">View site ↗</a>
+      <button class="btn btn--ghost" data-discard disabled>Discard</button>
+      <button class="btn btn--primary" data-save disabled>Save <kbd>⌘S</kbd></button>
+    </div>
+  </header>
+
+  <div class="banner" data-draft-banner hidden>
+    You have unsaved changes from a previous session.
+    <button class="btn btn--small btn--primary" data-restore>Restore draft</button>
+    <button class="btn btn--small btn--ghost" data-drop>Dismiss</button>
+  </div>
+
+  <div class="layout">
+    <nav class="side" aria-label="Sections" data-side></nav>
+
+    <main class="editor" data-editor></main>
+
+    <section class="preview" aria-label="Live preview">
+      <div class="preview__bar">
+        <select data-preview-page aria-label="Preview page"></select>
+        <div class="seg" role="group" aria-label="Device">
+          <button class="is-on" data-device="desktop" title="Desktop">Desktop</button>
+          <button data-device="mobile" title="Mobile">Mobile</button>
+        </div>
+        <button class="btn btn--small btn--ghost" data-reload title="Reload preview">↻</button>
+      </div>
+      <div class="preview__frame" data-frame-wrap><iframe data-frame title="Site preview"></iframe></div>
+    </section>
+  </div>
+
+  <!-- asset library -->
+  <div class="modal" data-modal hidden>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="libTitle">
+      <div class="modal__head">
+        <h2 id="libTitle">Asset library</h2>
+        <input type="search" placeholder="Search files…" data-lib-search>
+        <label class="btn btn--primary btn--small">Upload<input type="file" multiple hidden data-lib-upload></label>
+        <button class="btn btn--ghost btn--small" data-lib-close aria-label="Close">✕</button>
+      </div>
+      <div class="drop" data-lib-drop>Drop files here to upload</div>
+      <div class="lib" data-lib-grid></div>
+      <div class="modal__foot" data-lib-foot hidden>
+        <span data-lib-count></span>
+        <button class="btn btn--primary" data-lib-confirm>Add selected</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" data-toast></div>
+  <script src="admin.js"></script>
+</body>
+</html>

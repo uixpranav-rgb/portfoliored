@@ -1,0 +1,165 @@
+# Pages CMS (pagescms.org): edits content/content.json in the GitHub repo; each save is a commit → Vercel redeploys.
+media:
+  input: assets
+  output: assets   # matches the existing relative paths like "assets/fifa-hero.jpg"
+
+settings:
+  content:
+    merge: true    # keep any keys not described below instead of dropping them on save
+
+content:
+  - name: site
+    label: Portfolio content
+    type: file
+    path: content/content.json
+    format: json
+    fields:
+      - name: site
+        label: Site
+        type: object
+        fields:
+          - { name: name, type: string }
+          - { name: role, type: string }
+          - { name: title, label: Browser title, type: string }
+          - { name: description, label: SEO description, type: text }
+          - { name: email, type: string }
+          - { name: resumeUrl, label: Resume URL, type: string }
+          - { name: marquee, type: string }
+          - { name: footerNote, type: string }
+
+      - name: hero
+        label: Hero
+        type: object
+        fields:
+          - { name: eyebrow, type: string }
+          - { name: headline, type: text, description: One word or phrase per line }
+          - { name: intro, type: text }
+          - { name: hint, type: string }
+          - { name: scrollCue, type: string }
+          - { name: reactions, label: Click reactions, type: string, list: true }
+
+      - name: journey
+        label: Journey
+        type: object
+        fields:
+          - { name: eyebrow, type: string }
+          - name: items
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{role}" } }
+            fields:
+              - { name: date, type: string }
+              - { name: role, type: string }
+              - { name: desc, type: text }
+              - { name: meta, type: string }
+              - { name: trophy, label: Show trophy, type: boolean }
+
+      - name: work
+        label: Selected works (home)
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: allLabel, label: "\"See all\" label", type: string }
+
+      - name: projects
+        label: Projects
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: id, label: ID (used in the URL), type: string, pattern: "^[a-z0-9-]+$" }
+          - name: status
+            type: select
+            options: { values: [published, soon, draft] }
+          - { name: featured, label: Featured on home, type: boolean }
+          - { name: title, type: string }
+          - { name: subtitle, type: string }
+          - { name: year, type: string }
+          - { name: tags, type: string, list: true }
+          - { name: filters, type: string, list: true, description: "e.g. product, mobile, brand" }
+          - { name: cover, type: image }
+          - { name: heroImage, type: image }
+          - { name: badge, type: string }
+          - { name: line, label: One-line summary, type: text }
+          - name: facts
+            type: object
+            list: true
+            fields:
+              - { name: label, type: string }
+              - { name: value, type: string }
+              - { name: highlight, type: boolean }
+          - name: sections
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{heading}" } }
+            fields:
+              - { name: heading, type: string }
+              - name: blocks
+                type: object
+                list: true
+                fields:
+                  - name: type
+                    type: select
+                    options: { values: [text, quote, list, steps, gallery] }
+                  - { name: text, type: text, description: For text and quote }
+                  - { name: items, type: string, list: true, description: For list and steps }
+                  - { name: images, type: image, options: { multiple: true }, description: For gallery }
+
+      - name: projectsPage
+        label: Projects page
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: intro, type: text }
+
+      - name: services
+        label: Services
+        type: object
+        fields:
+          - { name: title, type: string }
+          - name: items
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, type: string }
+              - { name: tags, type: string, list: true }
+              - { name: line, type: text }
+              - { name: image, type: image }
+
+      - name: numbers
+        label: Numbers
+        type: object
+        fields:
+          - { name: eyebrow, type: string }
+          - name: items
+            type: object
+            list: true
+            fields:
+              - { name: value, type: string }
+              - { name: suffix, type: string }
+              - { name: label, type: text }
+
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: eyebrow, type: string }
+          - { name: title, type: string }
+          - { name: lede, type: text }
+          - { name: availability, type: string }
+          - { name: formTitle, type: string }
+          - { name: peekHello, type: string }
+          - { name: peekThanks, type: string }
+
+      - name: playground
+        label: Playground
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: intro, type: text }
+          - { name: pageSize, label: Items per page, type: number }
+          - name: items
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{title}" } }
+            fields:
+              - { name: image, type: image }
+              - { name: title, type: string }
+              - { name: caption, type: string }
+              - { name: tag, type: string, description: "e.g. Visual, UI, Mobile, Brand" }

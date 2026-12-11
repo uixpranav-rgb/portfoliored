@@ -1,0 +1,5 @@
+# Local-only CMS: Vercel can't run it (see server.py docstring)
+server.py
+admin/
+content/backups/
+.pages.yml

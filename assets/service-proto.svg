@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 582">
+              <rect width="780" height="582" fill="#1c0707"/>
+              <rect x="110" y="90" width="560" height="400" rx="16" fill="none" stroke="#fff" stroke-opacity=".15" stroke-width="2"/>
+              <path class="curve" d="M140 460 C 380 460, 400 120, 640 120" stroke="#cf0909" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <line x1="140" y1="460" x2="380" y2="460" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+              <line x1="640" y1="120" x2="400" y2="120" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+              <circle cx="380" cy="460" r="12" fill="#fff"/><circle cx="400" cy="120" r="12" fill="#fff"/>
+              <circle cx="140" cy="460" r="9" fill="#cf0909"/><circle cx="640" cy="120" r="9" fill="#cf0909"/>
+              <g class="pointer" transform="translate(410 128)"><path d="M0 0 L0 40 L11 30 L19 48 L26 45 L18 28 L32 28 Z" fill="#fff" stroke="#1c0707" stroke-width="2" stroke-linejoin="round"/></g>
+              <text x="140" y="80" fill="#fff" opacity=".7" font-family="Inter, sans-serif" font-weight="600" font-size="15" letter-spacing="2">CUBIC-BEZIER(.22, 1, .36, 1)</text>
+            </svg>
