@@ -4,7 +4,7 @@
     "role": "Senior Product Designer",
     "title": "Pranav — Senior Product Designer",
     "description": "Pranav is a Senior Product Designer making digital products look better, work smarter and feel easier.",
-    "email": "hello@yourdomain.com",
+    "email": "uix.pranav@gmail.com",
     "resumeUrl": "resume.pdf",
     "marquee": "Let’s make things that make sense",
     "footerNote": "© 2026 Pranav · Senior Product Designer"
@@ -84,9 +84,9 @@
         "product"
       ],
       "cover": "assets/fifa-hero.jpg",
+      "heroImage": "assets/fifa-hero.jpg",
       "badge": "Best Designer Award",
       "line": "Match-day parking discovery for fans travelling to the World Cup, designed at Way.com.",
-      "heroImage": "assets/fifa-hero.jpg",
       "facts": [
         {
           "label": "Project",
@@ -120,10 +120,13 @@
           "blocks": [
             {
               "type": "text",
-              "text": "Big match. Bigger crowds. One less thing to worry about: parking.\n\nFor fans travelling to FIFA World Cup 2026 matches, finding a reliable place to park is part of the match-day experience. The challenge was to make parking discovery feel clear, fast and dependable before the excitement of kick-off.\n\nI designed a match-focused parking experience that connects the event people are attending with nearby parking options, helping fans move from planning to a confident booking."
+              "text": "Big match. Bigger crowds. One less thing to worry about: parking.\n\nFor fans travelling to FIFA World Cup 2026 matches, finding a reliable place to park is part of the match-day experience. The challenge was to make parking discovery feel clear, fast and dependable before the excitement of kick-off.\n\nI designed a match-focused parking experience that connects the event people are attending with nearby parking options, helping fans move from planning to a confident booking.",
+              "items": [],
+              "images": []
             },
             {
               "type": "gallery",
+              "items": [],
               "images": [
                 "assets/fifa-1.jpg"
               ]
@@ -135,7 +138,9 @@
           "blocks": [
             {
               "type": "text",
-              "text": "Start with the match, not the parking lot.\n\nThe experience puts the event at the centre of the journey. Fans can orient themselves around the match and venue, then explore parking choices relevant to where they need to be.\n\nThe experience was shaped around three principles:"
+              "text": "Start with the match, not the parking lot.\n\nThe experience puts the event at the centre of the journey. Fans can orient themselves around the match and venue, then explore parking choices relevant to where they need to be.\n\nThe experience was shaped around three principles:",
+              "items": [],
+              "images": []
             },
             {
               "type": "list",
@@ -143,14 +148,18 @@
                 "Make match and venue discovery the starting point",
                 "Make nearby parking options easy to scan and compare",
                 "Keep the path from discovery to booking focused"
-              ]
+              ],
+              "images": []
             },
             {
               "type": "text",
-              "text": "The goal was to reduce decision friction without adding complexity to an already busy match-day journey."
+              "text": "The goal was to reduce decision friction without adding complexity to an already busy match-day journey.",
+              "items": [],
+              "images": []
             },
             {
               "type": "gallery",
+              "items": [],
               "images": [
                 "assets/fifa-2.jpg",
                 "assets/fifa-3.jpg",
@@ -164,7 +173,9 @@
           "blocks": [
             {
               "type": "text",
-              "text": "The visual direction needed to carry the energy of a global sporting event while keeping practical information easy to understand.\n\nThe design balances excitement with utility:"
+              "text": "The visual direction needed to carry the energy of a global sporting event while keeping practical information easy to understand.\n\nThe design balances excitement with utility:",
+              "items": [],
+              "images": []
             },
             {
               "type": "list",
@@ -172,11 +183,14 @@
                 "Strong event-led hierarchy that makes the match the hero",
                 "Clear venue and parking information with readable contrast",
                 "A focused layout that keeps key decisions in view"
-              ]
+              ],
+              "images": []
             },
             {
               "type": "text",
-              "text": "The visual system supports quick scanning. Event energy draws fans in; structured information helps them make a decision with confidence."
+              "text": "The visual system supports quick scanning. Event energy draws fans in; structured information helps them make a decision with confidence.",
+              "items": [],
+              "images": []
             }
           ]
         },
@@ -185,7 +199,9 @@
           "blocks": [
             {
               "type": "text",
-              "text": "From match intent to a parking plan."
+              "text": "From match intent to a parking plan.",
+              "items": [],
+              "images": []
             },
             {
               "type": "steps",
@@ -194,14 +210,18 @@
                 "Identify the venue",
                 "Explore nearby parking",
                 "Continue to booking"
-              ]
+              ],
+              "images": []
             },
             {
               "type": "text",
-              "text": "The journey is organised around a simple sequence: discover the match, identify the venue, explore nearby parking and continue to booking. Each step is designed to keep the next decision obvious.\n\nLess searching. More time for the match.\n\nBy connecting event discovery with parking discovery, the experience makes an essential part of match-day planning feel more straightforward."
+              "text": "The journey is organised around a simple sequence: discover the match, identify the venue, explore nearby parking and continue to booking. Each step is designed to keep the next decision obvious.\n\nLess searching. More time for the match.\n\nBy connecting event discovery with parking discovery, the experience makes an essential part of match-day planning feel more straightforward.",
+              "items": [],
+              "images": []
             },
             {
               "type": "gallery",
+              "items": [],
               "images": [
                 "assets/fifa-5.jpg",
                 "assets/fifa-6.jpg"
@@ -214,18 +234,25 @@
           "blocks": [
             {
               "type": "text",
-              "text": "The work brought event-led parking discovery into focus.\n\nThe project was recognised with a Best Designer Award at Way.com."
+              "text": "The work brought event-led parking discovery into focus.\n\nThe project was recognised with a Best Designer Award at Way.com.",
+              "items": [],
+              "images": []
             },
             {
               "type": "quote",
-              "text": "A useful reminder: great event experiences are built from the details fans should not have to worry about."
+              "text": "A useful reminder: great event experiences are built from the details fans should not have to worry about.",
+              "items": [],
+              "images": []
             },
             {
               "type": "text",
-              "text": "My focus was to make the practical part of match day feel effortless.\n\nA better parking journey gives fans one more reason to look forward to kick-off."
+              "text": "My focus was to make the practical part of match day feel effortless.\n\nA better parking journey gives fans one more reason to look forward to kick-off.",
+              "items": [],
+              "images": []
             },
             {
               "type": "gallery",
+              "items": [],
               "images": [
                 "assets/fifa-2.jpg",
                 "assets/fifa-3.jpg",
@@ -251,9 +278,9 @@
         "brand"
       ],
       "cover": "assets/moonbake.jpg",
+      "heroImage": "assets/moonbake.jpg",
       "badge": "",
       "line": "A sleepy little logo for a bakery that opens at 4am.",
-      "heroImage": "assets/moonbake.jpg",
       "facts": [
         {
           "label": "Project",
@@ -283,9 +310,9 @@
         "product"
       ],
       "cover": "assets/cover-saas.svg",
+      "heroImage": "assets/cover-saas.svg",
       "badge": "",
       "line": "Enterprise redesigns at PromptTech Global that lifted usability scores by 25%.",
-      "heroImage": "assets/cover-saas.svg",
       "facts": [
         {
           "label": "Company",
@@ -316,9 +343,9 @@
         "product"
       ],
       "cover": "assets/cover-iturn.svg",
+      "heroImage": "assets/cover-iturn.svg",
       "badge": "",
       "line": "A driving-lesson app with doorstep pickup, lesson scheduling and licence support.",
-      "heroImage": "assets/cover-iturn.svg",
       "facts": [
         {
           "label": "Company",
